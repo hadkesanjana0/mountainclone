@@ -1,0 +1,339 @@
+* {
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+    }
+
+    body,
+    html {
+        overflow-x: hidden;
+    }
+
+    .nav-bar {
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px;
+        color: whitesmoke;
+    }
+
+    .nav-bar a {
+
+        font-size: 20px;
+        font-weight: 600;
+        padding: 18px;
+        color: whitesmoke;
+    }
+
+    .nav-bar a:hover {
+        box-shadow: 0px 0px 2px rgb(242, 0, 255);
+        color: rgb(50, 177, 28);
+        text-decoration: underline;
+    }
+
+    .buttton i {
+        position: absolute;
+        top: 30px;
+        right: 10px;
+        width: 40px;
+        display: none;
+        font-size: 25px;
+
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    header {
+        height: 100vh;
+        width: 100vw;
+        background-image: url("https://static.vecteezy.com/system/resources/previews/027/482/848/non_2x/beautiful-sunset-in-the-mountains-panorama-of-the-mountains-ai-generative-free-photo.jpeg");
+        background-repeat: no-repeat;
+        background-position: bottom;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+    }
+
+    .header-contain {
+        margin-bottom: 80px;
+        color: whitesmoke;
+        text-align: center;
+
+    }
+
+    .header-contain h2 {
+        font-size: 4vmin;
+
+    }
+
+    .line h1 {
+        font-size: 7vmin;
+        margin-top: 30px;
+        margin-bottom: 50px;
+
+
+    }
+
+    .ctn {
+        padding: 8px 16px;
+        background-color: rgb(228, 13, 128);
+        color: white;
+        border-radius: 20px;
+        font-weight: 600;
+        text-align: center;
+
+    }
+
+    .ctn:hover {
+        background-color: rgb(205, 23, 199);
+        color: black;
+        padding: 8px 25px;
+        font-weight: 600;
+
+    }
+
+    .chiku {
+      background-color: rgb(235, 245, 242);
+        margin: 0%;
+        padding: 0%;
+    }
+
+    /* 2 */
+
+    section {
+        width: 80%;
+        margin: 80px auto;
+    }
+
+    .title {
+
+
+
+        text-align: center;
+        color: rgb(12, 12, 12);
+        line-height: 60px;
+        background-color: rgb(247, 226, 246);
+        font-size: 20px;
+    }
+
+    .title span {
+        color: rgb(224, 16, 85);
+    }
+
+    .row {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+
+
+    }
+
+    .row img:hover {
+        filter: blur(0.3px) brightness(0.9);
+    }
+
+    .row .cas {
+        margin: 30px auto;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        line-height: 25px;
+        box-shadow: 0px 1px 1px 2px;
+        padding: 15px;
+
+    }
+
+    .row p {
+        text-align: center;
+        color: #0a0a0a;
+    }
+
+    .event .row {
+        margin-top: 50px;
+    }
+
+    .row h3 {
+        margin-top: 10px;
+        font-size: 4vmin;
+        color: #484872;
+    }
+
+    p {
+        padding: 0px 40px;
+        margin-top: 10px;
+    }
+
+    .event .ctnm {
+        margin-top: 20px;
+    }
+
+    .ctnm {
+        padding: 8px 16px;
+        background-color: rgb(228, 13, 128);
+        color: white;
+        border-radius: 20px;
+        font-weight: 600;
+        text-align: center;
+        width: 200px;
+        margin: 0 auto;
+        display: block;
+
+    }
+
+    /* 3 */
+    .explore {
+        width: 100%;
+        height: 80vh;
+        background-image: url("https://cdn.pixabay.com/photo/2022/10/25/13/41/ladakh-7545887_1280.jpg");
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        align-items: center;
+
+    }
+
+    .explore-contain {
+        align-items: center;
+        width: 60%;
+        padding: 50px;
+        color: rgba(235, 239, 9, 0.885);
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+
+    .explore-contain h1 {
+
+        min-width: 7vmin;
+
+    }
+
+    .explore-contain p {
+        color: rgb(8, 234, 159);
+
+    }
+
+    .explore-contain .ctn {
+        margin-top: 20px;
+
+    }
+    .explore-contain {
+        width: 100%;
+    }
+   
+
+    /* 4 */
+    .roww {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+
+
+
+    }
+
+    .roww .cas {
+        margin: 30px auto;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        line-height: 25px;
+
+        padding: 15px;
+
+    }
+
+    .roww h1 {
+        margin-top: 10px;
+        font-size: 4vmin;
+        color: #484872;
+        background-color: rgb(248, 243, 237);
+        padding: 10px;
+    }
+
+
+    .roww p {
+        text-align: center;
+        color: #0a0a0a;
+        margin-top: 10px;
+    }
+
+    .ctnn {
+        padding: 8px 16px;
+        background-color: rgb(228, 13, 128);
+        color: white;
+        border-radius: 20px;
+        font-weight: 600;
+        text-align: center;
+        width: 200px;
+        margin: 0 auto;
+        display: block;
+        margin-top: 30px;
+
+    }
+
+
+    .image-logo img {
+
+        width: 250px;
+        margin: 10px;
+        align-items: center;
+        margin-left: 0px;
+        box-shadow: 0px 1px 1px 2px;
+        height: 200px;
+
+
+    }
+    .ooter{
+      width: 100%;
+    min-height:  200px;
+      margin: 0;
+    padding: 20px 80px;
+       text-align: center;
+       background-color: #484872;
+     margin-top: -90px;
+    
+
+    }
+    .ooter p {
+        color: whitesmoke;
+        font-size: 4vmin;
+    }
+    /* animation */
+ .tours   img{
+transition: transform .3s ease ;
+    }
+   .tours img:hover{
+        transform: scale(1.1);
+        
+    }
+
+    /* mobile view */
+    @media (max-width:855px) {
+        .logo {
+            position: absolute;
+        }
+
+        .navling {
+            display: none;
+        }
+
+        .buttton i {
+            display: flex;
+
+        }
+
+    }
